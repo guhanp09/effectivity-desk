@@ -178,7 +178,7 @@ h2{{margin-top:2em}}a{{color:#065b82}}.note{{padding:14px;border-left:4px solid 
 .scroll{{overflow-x:auto}}table{{border-collapse:collapse;width:100%;font-size:.9rem;background:white}}
 td,th{{padding:8px 10px;border-bottom:1px solid #c3d0d7;text-align:left;vertical-align:top}}
 th{{background:#e3edf1}}code{{overflow-wrap:anywhere}}footer{{margin-top:3rem;border-top:1px solid #bccad0;padding-top:16px}}</style>
-<main><header><p>Controlled-document and configuration review · {as_of}</p><h1>Effectivity Desk</h1>
+<main><header><p>Controlled-document and configuration review</p><h1>Effectivity Desk</h1>
 <p>Keep an unresolved configuration unresolved, and put evidence before implementation cost.</p>
 <a href="https://github.com/guhanp09/effectivity-desk">Source, tests and review procedure</a></header>
 <p class="note">Independent study. This tool does not determine airworthiness, approve compliance,
@@ -198,7 +198,7 @@ This is a review of the captured AD, not a statement that no later AD, AMOC or m
 <p><a href="{escape(bulletin["url"], quote=True)}">Manufacturer source PDF</a> ·
 <a href="manufacturer_scope_review.csv">Captured-scope review CSV</a></p>
 <h2>Synthetic Service Bulletin and installed-part cases</h2>
-<p>Invented SB-SIM-PUMP-01, revision {selected["revision"]}, selected from the supplied corpus as of {as_of}.
+<p>Invented SB-SIM-PUMP-01, revision {selected["revision"]}, selected from the supplied corpus.
 Rules combine model, airframe serial range and a single component's part number, serial and position.
 MATCH means a synthetic rule matches; it is not approval. NO_MATCH requires known excluding evidence.
 UNKNOWN records absent data or an incomplete inventory.</p>{synthetic_table}

@@ -1,16 +1,16 @@
 {
   "as_of": "2026-11-21",
   "inputs": {
-    "ad_2026_09_01.json": "4f505e759717391ca026b5daf216ba0e2e2a59e8bc078931288f828e5890c120",
-    "piper_sb1390_scope.json": "0ed79057640c5c9671fe2e3696726e244473f6d79307588cbeafdacbd205c1e7",
+    "ad_2026_09_01.json": "20488a8176f46e31b44ea7ecd88e8a8e7d4b0f4055e2bb59fcc491f72b6e3c8c",
+    "piper_sb1390_scope.json": "2f02f356e794fdb7fb3d7e9dba65a767c7e07e56446237185f1ee26e1ba99791",
     "sources/ad-2026-09-01.pdf": "4006799c9fb5108e66fc8ca0ea3dae99e76a7c65f01ef3d7043be7b3e0e02dce",
     "synthetic_review.json": "21670c16a819f2791fb222411616a9692310ee37eae244fa38541636fbeb2931"
   },
   "outputs": {
-    "index.html": "0b3cb1520e47dae51c1836b3876995d59ef6be7d96af019832b6835e67c795c5",
+    "index.html": "cdf52313752b72218dcfe9c2456704bbbece1e6295fb1fb6899998563496d060",
     "manufacturer_scope_review.csv": "25c45d08ebf853b02c1f7e1e0a30b01f235742134580bcc73fef734b85eb4101",
     "public_ad_scope_review.csv": "0d43e85c16042a6e6a2596b0806149ab98ebd227359ab274f1559082bc9d6d5d",
-    "review.json": "ae5b947af1a358ddb22159ab0d4400957d0fe7cdc64d8bcaaa6a78b5f2f5a368",
+    "review.json": "f0580b1f0dc6cc6b783a33c08424d6fca0bf9813abb0e045d15c5d7673aceee9",
     "synthetic_effectivity.csv": "6e90a605022fdf42edbf2c81ae8dfd4a7219011bc524e11fac80680fc21f7065",
     "synthetic_options.csv": "9c6525228619fc029d69b27a4b1023bfb9cd4b1ee95eee3969407a5a33c97a40",
     "synthetic_warranty.csv": "24ec9891e13cbd3458c5ae62b2421f2ef593c5bd7a0060edfa9a6b85d4c78c9d"
