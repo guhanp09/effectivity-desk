@@ -3,7 +3,6 @@
   "source_snapshot": {
     "title": "FAA AD 2026-09-01",
     "url": "https://www.govinfo.gov/content/pkg/FR-2026-04-29/pdf/2026-08306.pdf",
-    "retrieved_at_utc": "2026-11-21",
     "effective_date": "2026-06-03",
     "snapshot_file": "sources/ad-2026-09-01.pdf",
     "sha256": "4006799c9fb5108e66fc8ca0ea3dae99e76a7c65f01ef3d7043be7b3e0e02dce",
@@ -303,7 +302,6 @@
   "manufacturer_bulletin": {
     "url": "https://s3.amazonaws.com/pipercrm/Solution/20900/SB_1390.pdf",
     "sha256": "4c43dd450c1e19d3513ade88660f4027cc57ca209ca1647474cfa6ecfb546bfc",
-    "retrieved_at_utc": "2026-11-21T14:29:22.528964+00:00",
     "title": "Piper SB 1390 \u2014 focused PA-46-350P scope study",
     "document_date": "2023-07-18",
     "effective_date": "2023-07-20",
